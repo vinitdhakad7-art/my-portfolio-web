@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vinit Dhakad | Interactive Portfolio</title>
+  <style>
+    *{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+body{
+  background:gainsboro;
+  color:#170c0b;
+  scroll-behavior:smooth;
+}
+
+/* NAVBAR */
+nav{
+  position:fixed;
+  top:0;left:0;right:0;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:15px 8%;
+  background:wheat;
+  backdrop-filter: blur(10px);
+  border-bottom:1px solid #e2e8f0;
+  z-index:1000;
+}
+nav h2{color:#0F172A;}
+nav ul{display:flex;gap:20px;list-style:none;}
+nav ul li a{
+  color:#170c0b;
+  text-decoration:none;
+  font-size:15px;
+  font-weight:500;
+}
+nav ul li a:hover{color:#4f46e5;
+}
+
+/* HERO */
+header{
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  padding:120px 20px 60px;
+  background:linear-gradient(to left bottom , rgb(5, 5, 248),rgba(0, 255, 255, 0.842),rgb(238, 183, 81));
+}
+header h1{
+  font-size:48px;
+  color:#170c0b;
+}
+header h3{
+  margin:10px 0;
+  font-weight:400;
+  height:28px;
+  color:#501611;
+}
+header p{
+  max-width:600px;
+  margin:15px auto;
+  color:#501611;
+}
+.btn{
+  display:inline-block;
+  margin-top:25px;
+  padding:12px 28px;
+  background:#501611;
+  color:wheat;
+  border-radius:30px;
+  text-decoration:none;
+  font-weight:600;
+}
+.btn:hover{
+  transform: translatey(-10%);
+  transition: 200ms;
+  box-shadow: 5px 5px 10px #501611;
+}
+
+/* SECTIONS */
+section{padding:80px 8%;}
+.title{text-align:center;margin-bottom:40px;}
+.title h2{color:#501611;font-size:34px;}
+
+/* ABOUT */
+.about{text-align:center;max-width:900px;margin:auto;}
+.about p{color:darkgoldenrod; font-weight: bold; }
+
+/* SKILLS */
+.skills{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+  gap:20px;
+  margin-top:40px;
+}
+.skill{
+  background:black;
+  border:5px solid blue;
+  border-radius:16px;
+  padding:20px;
+  box-shadow: 5px 10px 10px black;
+  transition:0.3s;
+
+
+}
+.skill h4{margin-bottom:10px;color:gold;}
+.bar{
+  background:wheat;
+  height:8px;
+  border-radius:10px;
+  overflow:hidden;
+  
+}
+.bar span{
+  display:block;
+  height:100%;
+  width:0;
+  background:aqua;
+  transition:1.5s;
+}
+
+/* PROJECTS */
+.projects{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:25px;
+}
+.project{
+  background:black;
+  padding:25px;
+  border-radius:16px;
+  border:8px solid #0fe8c7;
+  transition:0.3s;
+  box-shadow: 5px 10px 10px black;
+}
+.project:hover{transform:translateY(-6px);}
+.skill:hover{transform:translateY(-6px);}
+.project h4{color:gold;margin-bottom:8px;}
+.project p{color:#edeff1;}
+
+/* CONTACT */
+.contact{text-align:center;}
+.contact p{margin:8px 0;color:#0F172A;}
+
+footer{
+  text-align:center;
+  padding:25px;
+  background:whitesmoke;
+  color:gray;
+  font-size:14px;
+}
+
+/* 📱 RESPONSIVE DESIGN */
+@media (max-width: 900px){
+  header h1{font-size:38px;}
+  .title h2{font-size:28px;}
+}
+
+@media (max-width: 600px){
+  nav{
+    flex-direction:column;
+    gap:10px;
+  }
+  nav ul{
+    flex-wrap:wrap;
+    justify-content:center;
+  }
+  header h1{font-size:30px;}
+  header p{font-size:14px;}
+  section{padding:60px 6%;}
+  .btn{padding:10px 22px;font-size:14px;}
+} </style>
+</head>
+<body>
+
+<nav>
+  <h2>VD</h2>
+  <ul>
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<header id="home">
+  <div>
+    <h1>Vinit Dhakad</h1>
+    <h3 id="typing"></h3>
+    <p>BCA fresher passionate about frontend development and building interactive, user‑friendly websites.</p>
+    <a href="#projects" class="btn">View Projects</a>
+  </div>
+</header>
+
+<section id="about">
+  <div class="title"><h2>About Me</h2></div>
+  <div class="about">
+    <p>BCA student at Vikram University, Ujjain (Expected 2026). Skilled in HTML, CSS, JavaScript and basic React. Always learning and improving.</p>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="title"><h2>Skills</h2></div>
+  <div class="skills">
+    <div class="skill"><h4>HTML</h4><div class="bar"><span data-width="90%"></span></div></div>
+    <div class="skill"><h4>CSS</h4><div class="bar"><span data-width="85%"></span></div></div>
+    <div class="skill"><h4>JavaScript</h4><div class="bar"><span data-width="75%"></span></div></div>
+    <div class="skill"><h4>React</h4><div class="bar"><span data-width="60%"></span></div></div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="title"><h2>Projects</h2></div>
+  <div class="projects">
+    <div class="project" onclick="openProject1()" style="cursor:pointer;"><h4>Product Store</h4><p>Modern responsive Shoping Store Page using HTML, CSS & JS.</p></div>
+    <div class="project" onclick="openProject2()" style="cursor:pointer;"><h4>JavaScript EMI Calculator</h4><p>Calculator with DOM manipulation.</p></div>
+    <div class="project" onclick="openProject()" style="cursor:pointer;">
+      <h4>Rapido Clone</h4>
+      <p><strong>Rapidoclone.html</strong> – Frontend clone of Rapido website built using HTML, CSS and JavaScript.</p>
+    
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="title"><h2>Contact</h2></div>
+  <div class="contact">
+    <p>📞 8085523746</p>
+    <p>📧 vinitdhakad7@gmail.com</p>
+    <p>📍 Mandsaur, MP</p>
+  </div>
+</section>
+
+<footer>© 2026 Vinit Dhakad</footer>
+
+<button class="theme-btn" onclick="toggleTheme()">☀</button>
+
+<script>
+  /* TYPING EFFECT */
+  const text = "Frontend Developer | Fresher";
+  let i = 0;
+  function typing(){
+    if(i < text.length){
+      document.getElementById("typing").innerHTML += text.charAt(i);
+      i++;
+      setTimeout(typing,100);
+    }
+  }
+  typing();
+
+  /* SKILL ANIMATION */
+  const spans = document.querySelectorAll('.bar span');
+  window.addEventListener('scroll',()=>{
+    spans.forEach(span=>{
+      const top = span.getBoundingClientRect().top;
+      if(top < window.innerHeight){
+        span.style.width = span.dataset.width;
+      }
+    })
+  })
+
+  /* THEME TOGGLE */
+  function toggleTheme(){
+    document.body.classList.toggle('light');
+    document.body.style.color="black";
+  }
+  /* OPEN PROJECT FUNCTION */
+  function openProject1(){
+    window.open('https://vinitdhakad7-art.github.io/productstoreapi/');
+  }
+  function openProject2(){
+    window.open('https://vinitdhakad7-art.github.io/emicalculator/');
+  }
+  function openProject(){
+    window.open('https://vinitdhakad7-art.github.io/my-first-repo/');
+  }
+
+</script>
+
+</body>
+</html>
